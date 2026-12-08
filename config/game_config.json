@@ -1,0 +1,847 @@
+{
+  "vehicle": {
+    "base_speed": 113.9,
+    "initial_speed": 0.0,
+    "wheelbase": 2.7,
+    "max_lateral_accel": 9.0,
+    "max_steer_angle": 0.5,
+    "steer_rate": 1.5,
+    "steer_return_rate": 2.5,
+    "slope_gravity": 6.0,
+    "coast_drag": 0.6,
+    "coast_drag_speed_coef": 0.015,
+    "low_speed_steer_floor": 2.0,
+    "reverse_enabled": true,
+    "reverse_max_speed": 8.0,
+    "reverse_accel": 6.0
+  },
+  "boundary": {
+    "wall_friction_decel": 30.0
+  },
+  "surface": {
+    "grip_water": 0.55,
+    "grip_snow": 0.65
+  },
+  "viewpoints": {
+    "enabled": true,
+    "mileage_fraction": 0.62,
+    "lateral_offset": 14.0,
+    "zone_radius": 20.0,
+    "stop_speed_max": 1.0
+  },
+  "fuel": {
+    "enabled": true,
+    "capacity": 100.0,
+    "base_drain": 0.10,
+    "speed_drain": 0.35,
+    "throttle_drain": 0.55,
+    "drain_scale": 1.0,
+    "refuel_rate": 18.0,
+    "low_threshold": 20.0,
+    "limp_power_scale": 0.25,
+    "service_fraction": 0.22,
+    "service_per_segment": 1,
+    "service_lateral_offset": 11.0,
+    "service_zone_radius": 22.0,
+    "stop_speed_max": 1.0
+  },
+  "damage": {
+    "enabled": false,
+    "max_health": 100.0,
+    "impact_damage_per_mps": 0.5,
+    "scrape_damage_per_mps": 1.2,
+    "min_speed": 2.0
+  },
+  "endless": {
+    "overrides": {
+      "fuel": {
+        "enabled": false
+      },
+      "vehicle": {
+        "reverse_enabled": false
+      },
+      "damage": {
+        "enabled": true
+      }
+    }
+  },
+  "tuning_shop": {
+    "engines": {
+      "stock": {
+        "name": "原厂发动机",
+        "throttle_rate": 12.0,
+        "throttle_taper": 0.85
+      },
+      "sport": {
+        "name": "运动发动机",
+        "throttle_rate": 16.0,
+        "throttle_taper": 0.88
+      },
+      "racing": {
+        "name": "赛车发动机",
+        "throttle_rate": 22.0,
+        "throttle_taper": 0.92
+      }
+    },
+    "brakes": {
+      "stock": {
+        "name": "原厂刹车",
+        "brake_rate": 22.0
+      },
+      "sport": {
+        "name": "运动刹车",
+        "brake_rate": 30.0
+      },
+      "racing": {
+        "name": "竞技刹车",
+        "brake_rate": 40.0
+      }
+    },
+    "equipped": {
+      "engine": "stock",
+      "brake": "stock"
+    }
+  },
+  "road": {
+    "width": 14.4,
+    "lanes": 4,
+    "radius": 2000.0,
+    "curvature_amplitude": 0.005,
+    "sample_count": 400,
+    "marker_spacing": 9.0,
+    "tree_spacing": 18.0,
+    "ground_size": 6000.0,
+    "edge_line_width": 0.28,
+    "edge_line_offset": 0.05,
+    "edge_line_inset": 0.2,
+    "dash_line_width": 0.18,
+    "center_line_width": 0.15,
+    "center_line_gap": 0.15,
+    "center_line_dashed": true,
+    "shoulder_skirt_depth": 1.5,
+    "arrow_spacing": 120.0
+  },
+  "terrain": {
+    "cell_size": 20.0,
+    "build_chunk_rows": 16,
+    "flatten_inner": 30.0,
+    "flatten_outer": 70.0,
+    "flat_distance": 180.0,
+    "hill_gain_distance": 1600.0,
+    "height_scale": 26.0,
+    "mountain_height": 70.0,
+    "mountain_frequency": 0.0007,
+    "mountain_power": 1.5,
+    "noise_frequency": 0.0012,
+    "noise_octaves": 4,
+    "noise_seed": 74321,
+    "distance_field_step": 48.0,
+    "river_bank_width": 80.0,
+    "water_surface_lift": 0.0,
+    "grass_colors": [
+      [
+        0.3,
+        0.5,
+        0.24
+      ],
+      [
+        0.44,
+        0.52,
+        0.26
+      ],
+      [
+        0.2,
+        0.4,
+        0.22
+      ]
+    ],
+    "dirt_color": [
+      0.44,
+      0.37,
+      0.25
+    ],
+    "rock_color": [
+      0.42,
+      0.41,
+      0.4
+    ],
+    "sand_color": [
+      0.63,
+      0.56,
+      0.4
+    ],
+    "water_color": [
+      0.16,
+      0.36,
+      0.52
+    ],
+    "rivers": [
+      {
+        "type": "river",
+        "cross_axis": "x",
+        "center_ratio": 0.35,
+        "wiggle_amp": 250.0,
+        "wiggle_count": 2,
+        "phase": 0.0,
+        "bed_base": -5.0,
+        "bed_amp": 3.0,
+        "full_width": 170.0,
+        "water_half_width": 14.0
+      },
+      {
+        "type": "canyon",
+        "cross_axis": "z",
+        "center_ratio": 0.65,
+        "wiggle_amp": 180.0,
+        "wiggle_count": 3,
+        "phase": 1.7,
+        "bed_base": -8.0,
+        "bed_amp": 5.0,
+        "full_width": 80.0,
+        "water_half_width": 10.0
+      }
+    ]
+  },
+  "road_elevation": {
+    "enabled": true,
+    "waves": [
+      [
+        2,
+        10.0
+      ],
+      [
+        5,
+        6.0
+      ],
+      [
+        11,
+        2.5
+      ]
+    ],
+    "max_grade": 0.05
+  },
+  "bridge": {
+    "height_threshold": 6.0,
+    "pylon_spacing": 24.0
+  },
+  "tunnel": {
+    "count": 2,
+    "placement_threshold": 9.0,
+    "target_length": 220.0,
+    "min_length": 60.0,
+    "min_bury": 5.0,
+    "separation": 700.0,
+    "mound_half_width": 46.0,
+    "mound_lift": 1.5,
+    "wall_margin": 0.9,
+    "arch_height": 5.5,
+    "portal_scale": 1.22,
+    "portal_depth": 1.4,
+    "light_spacing": 25.0
+  },
+  "levels": [
+    {
+      "id": "journey",
+      "name": "唐僧取经路",
+      "desc": "西行十万八千里，功德圆满",
+      "goal_value": 108000,
+      "unit": "里",
+      "meters_per_unit": 500.0,
+      "overrides": {
+        "terrain": {
+          "noise_seed": 74321
+        },
+        "scenery": {
+          "seed": 20261204
+        }
+      }
+    },
+    {
+      "id": "g318",
+      "name": "国道 G318",
+      "desc": "翻山越岭，多弯多坡",
+      "goal_value": 5476,
+      "unit": "公里",
+      "meters_per_unit": 1000.0,
+      "overrides": {
+        "terrain": {
+          "noise_seed": 31818,
+          "mountain_height": 120.0
+        },
+        "scenery": {
+          "seed": 318
+        },
+        "scenic_route": {
+          "seed": 318,
+          "sequence": [
+            "forest",
+            "snow",
+            "gorge",
+            "lake",
+            "village",
+            "snow",
+            "autumn"
+          ]
+        },
+        "road": {
+          "curvature_amplitude": 0.009,
+          "tree_spacing": 30.0
+        },
+        "road_elevation": {
+          "waves": [
+            [
+              3,
+              14.0
+            ],
+            [
+              7,
+              8.0
+            ],
+            [
+              17,
+              3.5
+            ]
+          ],
+          "max_grade": 0.06
+        },
+        "vehicle": {
+          "base_speed": 100.0
+        }
+      }
+    }
+  ],
+  "scenic_route": {
+    "seed": 20261204,
+    "segment_length_min": 700.0,
+    "segment_length_max": 1300.0,
+    "blend_length": 160.0,
+    "landmark_density": 2.0,
+    "landmark_lateral_min": 18.0,
+    "landmark_lateral_max": 70.0,
+    "sequence": [
+      "meadow",
+      "forest",
+      "village",
+      "lake",
+      "autumn",
+      "farmland",
+      "snow",
+      "gorge",
+      "pagoda"
+    ],
+    "types": {
+      "meadow": {
+        "label": "草原花海",
+        "weather": "晴 19℃",
+        "weather_sub": "微风 2级",
+        "ground": [
+          [
+            0.36,
+            0.56,
+            0.26
+          ],
+          [
+            0.48,
+            0.6,
+            0.28
+          ],
+          [
+            0.28,
+            0.48,
+            0.24
+          ]
+        ],
+        "tree_weights": {
+          "broadleaf": 2,
+          "bush": 3
+        },
+        "tree_density": 0.45,
+        "tuft_tint": [
+          1.05,
+          1.08,
+          0.92
+        ],
+        "flower_chance": 0.62,
+        "landmark": "flower_field",
+        "landmark_spacing": 220.0
+      },
+      "forest": {
+        "label": "云杉林海",
+        "weather": "多云 15℃",
+        "weather_sub": "湿度 78%",
+        "ground": [
+          [
+            0.18,
+            0.38,
+            0.2
+          ],
+          [
+            0.24,
+            0.44,
+            0.22
+          ],
+          [
+            0.14,
+            0.32,
+            0.18
+          ]
+        ],
+        "tree_weights": {
+          "pine": 5,
+          "poplar": 1,
+          "broadleaf": 1
+        },
+        "tree_density": 1.0,
+        "tree_palette": [
+          [
+            0.1,
+            0.3,
+            0.16
+          ],
+          [
+            0.13,
+            0.36,
+            0.18
+          ],
+          [
+            0.18,
+            0.4,
+            0.2
+          ]
+        ],
+        "flower_chance": 0.04,
+        "landmark": "rock_garden",
+        "landmark_spacing": 300.0
+      },
+      "village": {
+        "label": "山乡人家",
+        "weather": "阴 21℃",
+        "weather_sub": "多云转晴",
+        "ground": [
+          [
+            0.42,
+            0.52,
+            0.28
+          ],
+          [
+            0.5,
+            0.56,
+            0.3
+          ],
+          [
+            0.36,
+            0.46,
+            0.26
+          ]
+        ],
+        "tree_weights": {
+          "broadleaf": 3,
+          "poplar": 2,
+          "bush": 1
+        },
+        "tree_density": 0.6,
+        "flower_chance": 0.15,
+        "landmark": "village",
+        "landmark_spacing": 260.0
+      },
+      "lake": {
+        "label": "湖畔湿地",
+        "weather": "薄雾 14℃",
+        "weather_sub": "湿度 88%",
+        "ground": [
+          [
+            0.28,
+            0.5,
+            0.34
+          ],
+          [
+            0.36,
+            0.54,
+            0.36
+          ],
+          [
+            0.22,
+            0.44,
+            0.32
+          ]
+        ],
+        "tree_weights": {
+          "poplar": 3,
+          "broadleaf": 2,
+          "bush": 2
+        },
+        "tree_density": 0.55,
+        "flower_chance": 0.25,
+        "landmark": "lake",
+        "landmark_spacing": 420.0
+      },
+      "autumn": {
+        "label": "秋色长廊",
+        "weather": "晴 16℃",
+        "weather_sub": "西风 3级",
+        "ground": [
+          [
+            0.58,
+            0.46,
+            0.22
+          ],
+          [
+            0.64,
+            0.5,
+            0.24
+          ],
+          [
+            0.5,
+            0.4,
+            0.2
+          ]
+        ],
+        "tree_weights": {
+          "broadleaf": 5,
+          "pine": 1
+        },
+        "tree_density": 0.9,
+        "tree_palette": [
+          [
+            0.82,
+            0.42,
+            0.12
+          ],
+          [
+            0.88,
+            0.58,
+            0.16
+          ],
+          [
+            0.66,
+            0.28,
+            0.12
+          ]
+        ],
+        "tuft_tint": [
+          1.2,
+          0.95,
+          0.6
+        ],
+        "flower_chance": 0.05,
+        "landmark": "autumn_grove",
+        "landmark_spacing": 240.0
+      },
+      "farmland": {
+        "label": "金色田野",
+        "weather": "晴 23℃",
+        "weather_sub": "东南风 2级",
+        "ground": [
+          [
+            0.66,
+            0.6,
+            0.32
+          ],
+          [
+            0.72,
+            0.64,
+            0.34
+          ],
+          [
+            0.58,
+            0.54,
+            0.28
+          ]
+        ],
+        "tree_weights": {
+          "poplar": 3,
+          "bush": 2
+        },
+        "tree_density": 0.35,
+        "tuft_tint": [
+          1.3,
+          1.15,
+          0.6
+        ],
+        "flower_chance": 0.08,
+        "landmark": "windmill",
+        "landmark_spacing": 340.0
+      },
+      "snow": {
+        "label": "雪岭垭口",
+        "weather": "小雪 -4℃",
+        "weather_sub": "西北风 5级",
+        "ground": [
+          [
+            0.82,
+            0.86,
+            0.9
+          ],
+          [
+            0.9,
+            0.92,
+            0.94
+          ],
+          [
+            0.72,
+            0.78,
+            0.84
+          ]
+        ],
+        "tree_weights": {
+          "pine": 4,
+          "rock": 2
+        },
+        "tree_density": 0.7,
+        "tree_palette": [
+          [
+            0.16,
+            0.32,
+            0.22
+          ],
+          [
+            0.2,
+            0.38,
+            0.26
+          ],
+          [
+            0.24,
+            0.42,
+            0.28
+          ]
+        ],
+        "tuft_tint": [
+          1.1,
+          1.1,
+          1.1
+        ],
+        "flower_chance": 0.0,
+        "landmark": "snow_peak",
+        "landmark_spacing": 520.0
+      },
+      "gorge": {
+        "label": "丹霞峡谷",
+        "weather": "多云 26℃",
+        "weather_sub": "干燥少雨",
+        "ground": [
+          [
+            0.56,
+            0.34,
+            0.24
+          ],
+          [
+            0.64,
+            0.4,
+            0.26
+          ],
+          [
+            0.46,
+            0.28,
+            0.22
+          ]
+        ],
+        "tree_weights": {
+          "rock": 3,
+          "pine": 1,
+          "bush": 1
+        },
+        "tree_density": 0.4,
+        "tuft_tint": [
+          1.1,
+          0.85,
+          0.7
+        ],
+        "flower_chance": 0.02,
+        "landmark": "rock_garden",
+        "landmark_spacing": 200.0
+      },
+      "pagoda": {
+        "label": "古刹山门",
+        "weather": "阴 12℃",
+        "weather_sub": "山雾弥漫",
+        "ground": [
+          [
+            0.4,
+            0.48,
+            0.28
+          ],
+          [
+            0.48,
+            0.52,
+            0.3
+          ],
+          [
+            0.32,
+            0.42,
+            0.26
+          ]
+        ],
+        "tree_weights": {
+          "broadleaf": 3,
+          "pine": 2,
+          "bush": 1
+        },
+        "tree_density": 0.65,
+        "flower_chance": 0.1,
+        "landmark": "pagoda",
+        "landmark_spacing": 460.0
+      }
+    }
+  },
+  "scenery": {
+    "seed": 20261204,
+    "tree_skip_chance": 0.1,
+    "lateral_offset_min": 3.0,
+    "lateral_offset_max": 70.0,
+    "scale_min": 1.0,
+    "scale_max": 1.9,
+    "type_weights": {
+      "pine": 3,
+      "broadleaf": 3,
+      "poplar": 2,
+      "bush": 2,
+      "rock": 1
+    },
+    "tuft_spacing": 4.0,
+    "tuft_lateral_max": 45.0,
+    "scatter_skip_chance": 0.2,
+    "flower_chance": 0.12
+  },
+  "road_sign": {
+    "spacing": 300.0,
+    "lateral_offset": 2.5,
+    "panel_width": 10.5,
+    "panel_height": 4.4,
+    "panel_center_height": 6.6,
+    "suffixes": [
+      "乡",
+      "镇",
+      "县",
+      "区",
+      "市",
+      "省",
+      "直辖市",
+      "地区"
+    ]
+  },
+  "cockpit": {
+    "scale": 1.0,
+    "driver_eye_position": [
+      -0.33,
+      0.245,
+      0.0
+    ],
+    "steering_position": [
+      -0.33,
+      -0.16,
+      -0.505
+    ],
+    "steering_tilt_deg": 65.0,
+    "instrument_position": [
+      -0.33,
+      0.004,
+      -0.76
+    ],
+    "instrument_size": [
+      0.4,
+      0.18
+    ],
+    "instrument_tilt_deg": 22.0,
+    "speedometer_max": 450.0,
+    "speedometer_sweep_deg": 270.0,
+    "ar_hud_position": [
+      -0.33,
+      0.15,
+      -0.88
+    ],
+    "ar_hud_tilt_deg": 12.0,
+    "ar_hud_font_size": 40,
+    "ar_hud_pixel_size": 0.00125,
+    "ar_hud_alpha": 0.82,
+    "ar_hud_accel_threshold": 0.9,
+    "ar_hud_decel_threshold": 1.1,
+    "ar_hud_release_ratio": 0.45,
+    "ar_hud_bar_full_accel": 8.0,
+    "ar_hud_bar_width": 0.26,
+    "ar_hud_bar_height": 0.01,
+    "ar_hud_bar_y": -0.032,
+    "ar_hud_bar_base_alpha": 0.45,
+    "ar_hud_color_accel": [
+      0.3,
+      0.96,
+      0.8
+    ],
+    "ar_hud_color_decel": [
+      1.0,
+      0.74,
+      0.26
+    ]
+  },
+  "camera": {
+    "resolution": [
+      1920,
+      1080
+    ],
+    "near": 0.2,
+    "far": 3000.0,
+    "fov": 78.0,
+    "chase_offset": [0.0, 2.8, 5.5],
+    "chase_look_height": 1.0,
+    "switch_blend": 0.3,
+    "default_chase": false,
+    "look_distance": 7.0,
+    "look_pitch_deg": 15.0,
+    "look_sensitivity": 1.0,
+    "look_zoom": true,
+    "look_zoom_min": 3.0,
+    "look_zoom_max": 14.0,
+    "mirror_update_interval": 1,
+    "mirror_viewport_size": [
+      256,
+      144
+    ],
+    "mirror_fov": 75.0,
+    "mirror_near": 0.02,
+    "mirror_camera_local_position": [
+      0.94,
+      0.05,
+      -0.94
+    ],
+    "mirror_look_local_offset": [
+      0.75,
+      -0.16,
+      5.0
+    ],
+    "center_mirror_viewport_size": [
+      320,
+      92
+    ],
+    "center_mirror_camera_local_position": [
+      0.0,
+      0.375,
+      -0.52
+    ],
+    "center_mirror_look_local_offset": [
+      0.0,
+      -0.06,
+      6.0
+    ]
+  },
+  "audio": {
+    "enabled": true,
+    "master_volume": 0.8,
+    "sfx_volume": 0.9,
+    "ambient_volume": 0.35,
+    "ui_volume": 0.7,
+    "engine_volume": 0.85,
+    "engine_pitch_min": 0.8,
+    "engine_pitch_max": 1.6,
+    "engine_lowpass_hz": 4500.0,
+    "engine_eq_db": [3.0, 2.0, 1.0, 0.0, -1.0, -2.0]
+  },
+  "touch": {
+    "enabled": true,
+    "button_scale": 1.0,
+    "opacity": 0.55,
+    "steer_strength": 1.0,
+    "pedal_strength": 1.0
+  },
+  "debug": {
+    "enabled": false
+  }
+}
